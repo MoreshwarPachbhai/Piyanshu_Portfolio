@@ -1,0 +1,136 @@
+{
+  "_source": "Extracted strictly from uploaded resume PDF (Piyanshu_Dolare_Resume_Final).",
+  "_todos": [
+    "Resume has no Experience section (only 'Team Lead' role under the VTOL UAV Development Project).",
+    "Resume has no Certifications section.",
+    "Resume has no GitHub URL or external project/demo URLs.",
+    "Project images 'Payload.jpg', 'vitol.jpg', and 'autonomous-drone.jpg' saved in assets/images/."
+  ],
+  "personal": {
+    "name": "Piyanshu Dolare",
+    "headline": "Aeronautical Engineering",
+    "location": "Nagpur",
+    "phone": "+919623313258",
+    "email": "piyanshudolare2@gmail.com",
+    "links": {
+      "linkedin": "https://www.linkedin.com/in/piyanshu-dolare-4a8a1328b",
+      "github": null,
+      "todo": "TODO: Add GitHub profile URL (not present in resume)."
+    }
+  },
+  "summary": "Passionate Aeronautical Engineering student with strong hands-on experience in UAV systems, fixed-wing aircraft, VTOL platforms, and autonomous drone technologies. Skilled in aircraft fabrication, mission planning, payload integration, and embedded systems. Seeking opportunities in aerospace engineering, aviation, UAV development, aircraft maintenance, and research-oriented aerospace domains to apply practical engineering knowledge and innovation-driven problem solving.",
+  "education": [
+    {
+      "institution": "Priyadarshini College of Engineering",
+      "location": "Nagpur",
+      "degree": "B.Tech in Aeronautical Engineering",
+      "duration": "2023 - 2027",
+      "score": "SGPA : 7.0"
+    },
+    {
+      "institution": "Jagrut Mahavidyalaya",
+      "location": "Warud",
+      "degree": "Higher Secondary Certificate (HSC)",
+      "duration": "2022 - 2023",
+      "score": null
+    },
+    {
+      "institution": "Jagrut Mahavidyalaya",
+      "location": "Warud",
+      "degree": "Secondary School Certificate (SSC)",
+      "duration": "2020 - 2021",
+      "score": null
+    }
+  ],
+  "projects": [
+    {
+      "title": "Fixed-Wing UAV with Payload Delivery Mechanism",
+      "role": null,
+      "highlights": [
+        "Designed and developed a fully functional fixed-wing UAV with a 144 cm wingspan.",
+        "Fabricated the airframe using dense thermocol, foam, aluminum, and balsa wood.",
+        "Integrated a 1400kV BLDC motor, 30A ESC, FS-i6 transmitter-receiver system, servo actuators, and a 3S 2200mAh LiPo battery.",
+        "Developed a payload dropping mechanism for aerial delivery applications.",
+        "Successfully completed flight testing and stability validation."
+      ],
+      "technologiesUsed": [],
+      "image": "assets/images/Payload.jpg",
+      "links": [],
+      "todo": "TODO: No GitHub/demo links provided in resume."
+    },
+    {
+      "title": "VTOL UAV Development Project",
+      "role": "Team Lead",
+      "highlights": [
+        "Led a UAV development team in designing and building a VTOL UAV platform.",
+        "Managed hardware integration, airframe fabrication, system assembly, and component selection.",
+        "Coordinated project execution, workflow management, and subsystem integration.",
+        "Contributed to aircraft structural design and overall system development."
+      ],
+      "technologiesUsed": [
+        "VTOL UAV Systems"
+      ],
+      "image": "assets/images/vitol.jpg",
+      "links": [],
+      "todo": "TODO: No GitHub/demo links provided in resume."
+    },
+    {
+      "title": "Autonomous Drone System",
+      "role": null,
+      "highlights": [
+        "Worked on autonomous drone operations using Mission Planner and flight control systems.",
+        "Implemented waypoint-based mission planning and autonomous flight functionalities.",
+        "Integrated telemetry systems and basic flight automation concepts.",
+        "Explored UAV navigation, control systems, and autonomous mission execution."
+      ],
+      "technologiesUsed": [
+        "Mission Planner"
+      ],
+      "image": "assets/images/autonomous-drone.jpg",
+      "imageCredit": {
+        "title": "Flying quadcopter drone agriculture farming",
+        "author": "ackab1",
+        "sourceUrl": "https://www.flickr.com/photos/57826643@N08/15712761628",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "links": [],
+      "todo": "TODO: No GitHub/demo links provided in resume."
+    }
+  ],
+  "skills": {
+    "toolsAndPlatforms": [
+      "Mission Planner",
+      "Arduino IDE",
+      "QGroundControl",
+      "SolidWorks"
+    ],
+    "technicalSkills": [
+      "Hardware Prototyping and Fabrication",
+      "Mechanical Maintenance and Repair",
+      "UAV Design and Development",
+      "Radio Control Systems",
+      "Aircraft Control Systems",
+      "Flight Testing and RC Operations"
+    ],
+    "softSkills": [
+      "Leadership",
+      "Teamwork",
+      "Problem Solving",
+      "Critical Thinking"
+    ]
+  },
+  "experience": {
+    "items": [],
+    "todo": "TODO: No standalone Experience section in resume (only 'Team Lead' under VTOL UAV Development Project). Confirm whether to add internships/experience or hide/adapt the Experience block in Stage 6."
+  },
+  "certifications": {
+    "items": [],
+    "todo": "TODO: No Certifications section in resume. Confirm whether to provide certifications or omit them in Stage 6."
+  },
+  "achievements": [
+    "Participated in 10+ Aero Modelling Competitions.",
+    "Designed and built multiple quadcopters, fixed-wing aircraft, and UAV systems.",
+    "Developed real-life aerospace hardware projects and RC aircraft models."
+  ]
+}

@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Piyanshu Dolare — Aeronautical Engineering Portfolio</title>
+  <meta name="description" content="Portfolio of Piyanshu Dolare, Aeronautical Engineering student in Nagpur specializing in UAV systems, fixed-wing aircraft, VTOL platforms, and autonomous drone technologies.">
+  <meta name="author" content="Piyanshu Dolare">
+  <meta name="theme-color" content="#FFE500">
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Piyanshu Dolare — Aeronautical Engineering Portfolio">
+  <meta property="og:description" content="Aeronautical Engineering student specializing in fixed-wing UAVs, VTOL platforms, autonomous drone mission planning, and RC aircraft fabrication.">
+  <meta property="og:image" content="assets/images/vitol.jpg">
+
+  <!-- Neo-Brutalist Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='4' width='56' height='56' fill='%23FFE500' stroke='%23000000' stroke-width='6'/%3E%3Cpolygon points='32,12 52,48 32,40 12,48' fill='%2300E5FF' stroke='%23000000' stroke-width='4' stroke-linejoin='miter'/%3E%3C/svg%3E">
+
+  <script>
+    document.documentElement.classList.replace('no-js', 'js-ready');
+  </script>
+
+  <!-- Neo-Brutalist Display & Body Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ======================================================================
+       STICKY NEO-BRUTALIST NAVBAR
+       ====================================================================== -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="navbar" aria-label="Primary Navigation">
+        <a href="#hero" class="navbar__brand">
+          <span>Piyanshu Dolare</span>
+          <span class="navbar__brand-tag">UAV</span>
+        </a>
+
+        <button
+          id="nav-toggle"
+          type="button"
+          class="navbar__toggle"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="navbar__toggle-icon" aria-hidden="true">
+            <span class="navbar__toggle-line"></span>
+            <span class="navbar__toggle-line"></span>
+            <span class="navbar__toggle-line"></span>
+          </span>
+        </button>
+
+        <ul id="primary-nav" class="navbar__links">
+          <li><a href="#about" class="navbar__link">About</a></li>
+          <li><a href="#skills" class="navbar__link">Skills</a></li>
+          <li><a href="#projects" class="navbar__link">Projects</a></li>
+          <li><a href="#education" class="navbar__link">Education</a></li>
+          <li><a href="#contact" class="navbar__link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ====================================================================
+         HERO SECTION
+         ==================================================================== -->
+    <section id="hero" class="hero" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero__grid">
+          <!-- Primary Hero Column -->
+          <div class="hero__main">
+            <div class="hero__stickers">
+              <span class="sticker sticker--tilt-left">B.Tech 2023 – 2027</span>
+              <span class="sticker bg-pink sticker--tilt-right">Nagpur</span>
+              <span class="sticker bg-cyan">10+ Aero Competitions</span>
+            </div>
+
+            <div class="hero__title-wrap">
+              <h1 id="hero-heading" class="hero__name">
+                Piyanshu <span class="hero__name-highlight">Dolare</span>
+              </h1>
+              <p class="hero__role">Aeronautical Engineering · UAV Systems &amp; RC Aircraft</p>
+            </div>
+
+            <p class="hero__intro">
+              Passionate Aeronautical Engineering student with strong hands-on experience in UAV systems,
+              fixed-wing aircraft, VTOL platforms, and autonomous drone technologies.
+            </p>
+
+            <div class="hero__cta">
+              <a href="#projects" class="btn btn--primary btn--lg">Explore Projects ↓</a>
+              <a href="#contact" class="btn btn--cyan btn--lg">Get in Touch</a>
+              <a
+                href="https://www.linkedin.com/in/piyanshu-dolare-4a8a1328b"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--secondary btn--lg"
+              >
+                LinkedIn ↗
+              </a>
+            </div>
+          </div>
+
+          <!-- Secondary Telemetry / Spec Card -->
+          <aside class="hero__panel" aria-label="Quick Engineering Overview">
+            <div class="card card--yellow">
+              <div class="card__header bg-lime">
+                <span class="eyebrow">Flight Brief // Resume Snapshot</span>
+              </div>
+              <div class="card__body">
+                <ul class="hero__spec-list">
+                  <li class="hero__spec-item">
+                    <span class="hero__spec-label">Degree</span>
+                    <span class="hero__spec-value">B.Tech in Aeronautical Engineering</span>
+                  </li>
+                  <li class="hero__spec-item">
+                    <span class="hero__spec-label">Core Focus</span>
+                    <span class="hero__spec-value">Fixed-Wing, VTOL &amp; Autonomous UAVs</span>
+                  </li>
+                  <li class="hero__spec-item">
+                    <span class="hero__spec-label">Key Tools</span>
+                    <span class="hero__spec-value">Mission Planner · SolidWorks · QGroundControl</span>
+                  </li>
+                  <li class="hero__spec-item">
+                    <span class="hero__spec-label">Track Record</span>
+                    <span class="hero__spec-value">10+ Aero Modelling Competitions</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="hero__sticker-tray" aria-hidden="true">
+              <span class="sticker bg-orange sticker--tilt-left">Team Lead · VTOL UAV</span>
+              <span class="sticker bg-white sticker--tilt-right">144 cm Fixed-Wing</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         ABOUT SECTION
+         ==================================================================== -->
+    <section id="about" class="section section--bordered" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-heading__eyebrow">01 / Profile</span>
+          <h2 id="about-heading" class="section-heading__title">About</h2>
+        </div>
+
+        <div class="about__grid">
+          <article class="card reveal">
+            <div class="card__header bg-yellow">
+              <h3>Professional Summary</h3>
+            </div>
+            <div class="card__body">
+              <p class="about__summary-text">
+                Passionate Aeronautical Engineering student with strong hands-on experience in UAV systems,
+                fixed-wing aircraft, VTOL platforms, and autonomous drone technologies. Skilled in aircraft
+                fabrication, mission planning, payload integration, and embedded systems. Seeking opportunities
+                in aerospace engineering, aviation, UAV development, aircraft maintenance, and research-oriented
+                aerospace domains to apply practical engineering knowledge and innovation-driven problem solving.
+              </p>
+              <div class="cluster">
+                <span class="tag tag--lime">Aircraft Fabrication</span>
+                <span class="tag tag--cyan">Mission Planning</span>
+                <span class="tag tag--pink">Payload Integration</span>
+                <span class="tag tag--orange">Embedded Systems</span>
+              </div>
+            </div>
+          </article>
+
+          <aside class="reveal" aria-label="Resume Profile Facts">
+            <ul class="about__facts">
+              <li class="about__fact-box bg-cyan">
+                <span class="about__fact-label">Current Program</span>
+                <span class="about__fact-value">B.Tech in Aeronautical Engineering (2023 - 2027)</span>
+              </li>
+              <li class="about__fact-box bg-white">
+                <span class="about__fact-label">Institution</span>
+                <span class="about__fact-value">Priyadarshini College of Engineering, Nagpur · SGPA : 7.0</span>
+              </li>
+              <li class="about__fact-box bg-lime">
+                <span class="about__fact-label">Target Domains</span>
+                <span class="about__fact-value">
+                  Aerospace Engineering · Aviation · UAV Development · Aircraft Maintenance · Aerospace Research
+                </span>
+              </li>
+              <li class="about__fact-box bg-yellow">
+                <span class="about__fact-label">Competitions</span>
+                <span class="about__fact-value">Participated in 10+ Aero Modelling Competitions</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SKILLS SECTION
+         ==================================================================== -->
+    <section id="skills" class="section section--bordered" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-heading__eyebrow">02 / Capabilities</span>
+          <h2 id="skills-heading" class="section-heading__title">Skills</h2>
+          <p class="section-heading__subtitle">
+            Tools, technical aerospace competencies, and leadership capabilities from Piyanshu's resume.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Tools & Platforms -->
+          <article class="card card--interactive reveal">
+            <div class="card__header bg-cyan skill-card__header">
+              <h3>Tools &amp; Platforms</h3>
+              <span class="skill-card__count">04</span>
+            </div>
+            <div class="card__body">
+              <ul class="skill-chips">
+                <li class="skill-chip">Mission Planner</li>
+                <li class="skill-chip">Arduino IDE</li>
+                <li class="skill-chip">QGroundControl</li>
+                <li class="skill-chip">SolidWorks</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Technical Skills -->
+          <article class="card card--interactive reveal">
+            <div class="card__header bg-yellow skill-card__header">
+              <h3>Technical Skills</h3>
+              <span class="skill-card__count">06</span>
+            </div>
+            <div class="card__body">
+              <ul class="skill-chips">
+                <li class="skill-chip">Hardware Prototyping and Fabrication</li>
+                <li class="skill-chip">Mechanical Maintenance and Repair</li>
+                <li class="skill-chip">UAV Design and Development</li>
+                <li class="skill-chip">Radio Control Systems</li>
+                <li class="skill-chip">Aircraft Control Systems</li>
+                <li class="skill-chip">Flight Testing and RC Operations</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Soft Skills -->
+          <article class="card card--interactive reveal">
+            <div class="card__header bg-pink skill-card__header">
+              <h3>Soft Skills</h3>
+              <span class="skill-card__count">04</span>
+            </div>
+            <div class="card__body">
+              <ul class="skill-chips">
+                <li class="skill-chip">Leadership</li>
+                <li class="skill-chip">Teamwork</li>
+                <li class="skill-chip">Problem Solving</li>
+                <li class="skill-chip">Critical Thinking</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         PROJECTS SECTION
+         ==================================================================== -->
+    <section id="projects" class="section section--bordered" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-heading__eyebrow">03 / Hardware &amp; Flight</span>
+          <h2 id="projects-heading" class="section-heading__title">Projects</h2>
+          <p class="section-heading__subtitle">
+            Hands-on UAV, fixed-wing, VTOL, and autonomous drone builds from design and airframe fabrication to flight testing.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <!-- Project 1: Fixed-Wing UAV with Payload Delivery Mechanism (local image: Payload.jpg) -->
+          <article class="card card--interactive reveal">
+            <div class="project-card__media project-card__media--payload">
+              <img
+                src="assets/images/Payload.jpg"
+                alt="Piyanshu Dolare holding a red fixed-wing UAV overhead with an RC transmitter outdoors"
+                width="613"
+                height="767"
+                loading="lazy"
+              >
+              <span class="project-card__index">PRJ // 01</span>
+            </div>
+
+            <div class="card__body">
+              <h3 class="project-card__title">Fixed-Wing UAV with Payload Delivery Mechanism</h3>
+
+              <ul class="project-card__points">
+                <li>Designed and developed a fully functional fixed-wing UAV with a 144 cm wingspan.</li>
+                <li>Fabricated the airframe using dense thermocol, foam, aluminum, and balsa wood.</li>
+                <li>Integrated a 1400kV BLDC motor, 30A ESC, FS-i6 transmitter-receiver system, servo actuators, and a 3S 2200mAh LiPo battery.</li>
+                <li>Developed a payload dropping mechanism for aerial delivery applications.</li>
+                <li>Successfully completed flight testing and stability validation.</li>
+              </ul>
+
+              <div class="cluster project-card__tags" aria-label="Hardware and specifications">
+                <span class="tag tag--yellow">144 cm Wingspan</span>
+                <span class="tag">1400kV BLDC</span>
+                <span class="tag">30A ESC</span>
+                <span class="tag">FS-i6 TX/RX</span>
+                <span class="tag">3S 2200mAh LiPo</span>
+              </div>
+            </div>
+
+            <!-- TODO: Add external GitHub/demo URLs if available (none provided in resume) -->
+            <div class="card__footer project-card__footer">
+              <a href="#contact" class="btn btn--sm btn--primary">Inquire About Build →</a>
+              <a
+                href="https://www.linkedin.com/in/piyanshu-dolare-4a8a1328b"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="link"
+              >
+                LinkedIn ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2: VTOL UAV Development Project (local image: vitol.jpg) -->
+          <article class="card card--interactive reveal">
+            <div class="project-card__media">
+              <img
+                src="assets/images/vitol.jpg"
+                alt="VTOL UAV development team holding the red VTOL aircraft airframe and multi-rotor boom wing assembly indoors"
+                width="877"
+                height="675"
+                loading="lazy"
+              >
+              <span class="project-card__index">PRJ // 02</span>
+              <span class="badge badge--pink project-card__role">Team Lead</span>
+            </div>
+
+            <div class="card__body">
+              <h3 class="project-card__title">VTOL UAV Development Project</h3>
+
+              <ul class="project-card__points">
+                <li>Led a UAV development team in designing and building a VTOL UAV platform.</li>
+                <li>Managed hardware integration, airframe fabrication, system assembly, and component selection.</li>
+                <li>Coordinated project execution, workflow management, and subsystem integration.</li>
+                <li>Contributed to aircraft structural design and overall system development.</li>
+              </ul>
+
+              <div class="cluster project-card__tags" aria-label="Technologies and tools used">
+                <span class="tag tag--cyan">VTOL UAV Systems</span>
+                <span class="tag tag--pink">Team Lead</span>
+              </div>
+            </div>
+
+            <!-- TODO: Add external GitHub/demo URLs if available (none provided in resume) -->
+            <div class="card__footer project-card__footer">
+              <a href="#contact" class="btn btn--sm btn--cyan">Inquire About Build →</a>
+              <a
+                href="https://www.linkedin.com/in/piyanshu-dolare-4a8a1328b"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="link"
+              >
+                LinkedIn ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3: Autonomous Drone System
+               Image Source: "Flying quadcopter drone agriculture farming" by ackab1
+               URL: https://www.flickr.com/photos/57826643@N08/15712761628
+               License: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/) -->
+          <article class="card card--interactive reveal">
+            <div class="project-card__media">
+              <img
+                src="assets/images/autonomous-drone.jpg"
+                alt="Quadcopter drone hovering autonomously in outdoor flight"
+                width="1023"
+                height="575"
+                loading="lazy"
+              >
+              <span class="project-card__index">PRJ // 03</span>
+            </div>
+
+            <div class="card__body">
+              <h3 class="project-card__title">Autonomous Drone System</h3>
+
+              <ul class="project-card__points">
+                <li>Worked on autonomous drone operations using Mission Planner and flight control systems.</li>
+                <li>Implemented waypoint-based mission planning and autonomous flight functionalities.</li>
+                <li>Integrated telemetry systems and basic flight automation concepts.</li>
+                <li>Explored UAV navigation, control systems, and autonomous mission execution.</li>
+              </ul>
+
+              <div class="cluster project-card__tags" aria-label="Technologies and tools used">
+                <span class="tag tag--lime">Mission Planner</span>
+              </div>
+
+              <p class="project-card__credit">
+                Photo: <a href="https://www.flickr.com/photos/57826643@N08/15712761628" target="_blank" rel="noopener noreferrer" class="link">ackab1</a> ·
+                <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener noreferrer" class="link">CC BY-SA 2.0</a>
+              </p>
+            </div>
+
+            <!-- TODO: Add external GitHub/demo URLs if available (none provided in resume) -->
+            <div class="card__footer project-card__footer">
+              <a href="#contact" class="btn btn--sm btn--lime">Inquire About Build →</a>
+              <a
+                href="https://www.linkedin.com/in/piyanshu-dolare-4a8a1328b"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="link"
+              >
+                LinkedIn ↗
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         EDUCATION, LEADERSHIP & ACHIEVEMENTS SECTION (STAGE 6)
+         TODO: Resume contains no standalone Experience or Certifications section;
+               only Team Lead role under VTOL UAV Development Project is listed.
+         ==================================================================== -->
+    <section id="education" class="section section--bordered" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-heading__eyebrow">04 / Credentials</span>
+          <h2 id="education-heading" class="section-heading__title">Education &amp; Achievements</h2>
+          <p class="section-heading__subtitle">
+            Academic background, project leadership, and aero modelling milestones.
+          </p>
+        </div>
+
+        <div class="credentials-grid">
+          <!-- Education Timeline -->
+          <div>
+            <h3 style="margin-bottom: var(--space-4);">Education</h3>
+            <ol class="timeline">
+              <li class="timeline__item reveal">
+                <article class="card">
+                  <div class="card__header bg-yellow timeline__meta">
+                    <span class="eyebrow">2023 – 2027</span>
+                    <span class="badge">SGPA : 7.0</span>
+                  </div>
+                  <div class="card__body">
+                    <h4 class="timeline__degree">B.Tech in Aeronautical Engineering</h4>
+                    <p class="timeline__school">Priyadarshini College of Engineering | Nagpur</p>
+                  </div>
+                </article>
+              </li>
+
+              <li class="timeline__item timeline__item--accent reveal">
+                <article class="card">
+                  <div class="card__header bg-cyan timeline__meta">
+                    <span class="eyebrow">2022 – 2023</span>
+                    <span class="badge">HSC</span>
+                  </div>
+                  <div class="card__body">
+                    <h4 class="timeline__degree">Higher Secondary Certificate (HSC)</h4>
+                    <p class="timeline__school">Jagrut Mahavidyalaya | Warud</p>
+                  </div>
+                </article>
+              </li>
+
+              <li class="timeline__item reveal">
+                <article class="card">
+                  <div class="card__header bg-white timeline__meta">
+                    <span class="eyebrow">2020 – 2021</span>
+                    <span class="badge">SSC</span>
+                  </div>
+                  <div class="card__body">
+                    <h4 class="timeline__degree">Secondary School Certificate (SSC)</h4>
+                    <p class="timeline__school">Jagrut Mahavidyalaya | Warud</p>
+                  </div>
+                </article>
+              </li>
+            </ol>
+          </div>
+
+          <!-- Leadership & Awards / Achievements -->
+          <div class="achievement-stack">
+            <article class="card reveal">
+              <div class="card__header bg-pink">
+                <h3>Leadership Highlight</h3>
+              </div>
+              <div class="card__body">
+                <div class="cluster">
+                  <span class="badge badge--yellow">Team Lead</span>
+                  <span class="badge">VTOL UAV Development Project</span>
+                </div>
+                <p>
+                  Led a UAV development team in designing and building a VTOL UAV platform, managing
+                  hardware integration, airframe fabrication, system assembly, component selection, and
+                  subsystem coordination.
+                </p>
+              </div>
+            </article>
+
+            <article class="card reveal">
+              <div class="card__header bg-lime">
+                <h3>Awards &amp; Achievements</h3>
+              </div>
+              <div class="card__body">
+                <ul class="achievement-list">
+                  <li class="achievement-item">
+                    <span class="achievement-item__num">01</span>
+                    <span>Participated in 10+ Aero Modelling Competitions.</span>
+                  </li>
+                  <li class="achievement-item">
+                    <span class="achievement-item__num">02</span>
+                    <span>Designed and built multiple quadcopters, fixed-wing aircraft, and UAV systems.</span>
+                  </li>
+                  <li class="achievement-item">
+                    <span class="achievement-item__num">03</span>
+                    <span>Developed real-life aerospace hardware projects and RC aircraft models.</span>
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         CONTACT SECTION (STAGE 7)
+         TODO: Add GitHub link if created later (not present in resume)
+         ==================================================================== -->
+    <section id="contact" class="section section--bordered" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-heading__eyebrow">05 / Connect</span>
+          <h2 id="contact-heading" class="section-heading__title">Contact</h2>
+          <p class="section-heading__subtitle">
+            Open to opportunities in aerospace engineering, aviation, UAV development, aircraft maintenance, and research.
+          </p>
+        </div>
+
+        <div class="contact__grid">
+          <!-- Direct Contact Details -->
+          <article class="card reveal">
+            <div class="card__header bg-cyan">
+              <h3>Direct Channels</h3>
+            </div>
+            <div class="card__body">
+              <ul class="contact-list">
+                <li class="contact-item">
+                  <div>
+                    <span class="contact-item__label">Email</span>
+                    <a href="mailto:piyanshudolare2@gmail.com" class="link contact-item__value">
+                      piyanshudolare2@gmail.com
+                    </a>
+                  </div>
+                  <button
+                    type="button"
+                    id="copy-email-btn"
+                    class="btn btn--sm btn--primary"
+                    data-copy="piyanshudolare2@gmail.com"
+                  >
+                    Copy
+                  </button>
+                </li>
+
+                <li class="contact-item">
+                  <div>
+                    <span class="contact-item__label">Phone</span>
+                    <a href="tel:+919623313258" class="link contact-item__value">+919623313258</a>
+                  </div>
+                  <a href="tel:+919623313258" class="btn btn--sm btn--lime">Call</a>
+                </li>
+
+                <li class="contact-item">
+                  <div>
+                    <span class="contact-item__label">Location</span>
+                    <span class="contact-item__value">Nagpur</span>
+                  </div>
+                  <span class="badge bg-yellow">Base</span>
+                </li>
+
+                <li class="contact-item">
+                  <div>
+                    <span class="contact-item__label">LinkedIn</span>
+                    <a
+                      href="https://www.linkedin.com/in/piyanshu-dolare-4a8a1328b"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="link contact-item__value"
+                    >
+                      linkedin.com/in/piyanshu-dolare-4a8a1328b
+                    </a>
+                  </div>
+                  <a
+                    href="https://www.linkedin.com/in/piyanshu-dolare-4a8a1328b"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn--sm btn--secondary"
+                  >
+                    Open ↗
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Contact Message Form UI -->
+          <article class="card reveal">
+            <div class="card__header bg-yellow">
+              <h3>Send a Message</h3>
+            </div>
+            <div class="card__body">
+              <form id="contact-form" class="contact-form" novalidate>
+                <div class="form-field">
+                  <label for="contact-name" class="form-label">Your Name</label>
+                  <input
+                    id="contact-name"
+                    name="name"
+                    type="text"
+                    class="form-input"
+                    placeholder="e.g. Hiring Manager / Team Lead"
+                    required
+                    autocomplete="name"
+                  >
+                </div>
+
+                <div class="form-field">
+                  <label for="contact-email" class="form-label">Your Email</label>
+                  <input
+                    id="contact-email"
+                    name="email"
+                    type="email"
+                    class="form-input"
+                    placeholder="you@example.com"
+                    required
+                    autocomplete="email"
+                  >
+                </div>
+
+                <div class="form-field">
+                  <label for="contact-message" class="form-label">Message</label>
+                  <textarea
+                    id="contact-message"
+                    name="message"
+                    class="form-textarea"
+                    placeholder="Share role details, UAV project inquiry, or research opportunity..."
+                    required
+                  ></textarea>
+                </div>
+
+                <div class="cluster">
+                  <button type="submit" class="btn btn--lg btn--orange">Open Email Draft →</button>
+                </div>
+
+                <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+              </form>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       FOOTER
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <p class="mono">PIYANSHU DOLARE · AERONAUTICAL ENGINEERING · NAGPUR</p>
+        <p class="site-footer__meta">
+          Autonomous drone photo by ackab1 (CC BY-SA 2.0)
+        </p>
+      </div>
+
+      <nav class="site-footer__links" aria-label="Footer Navigation">
+        <a href="#hero" class="site-footer__link">Top</a>
+        <a href="#projects" class="site-footer__link">Projects</a>
+        <a href="#education" class="site-footer__link">Education</a>
+        <a href="mailto:piyanshudolare2@gmail.com" class="site-footer__link">Email</a>
+        <a
+          href="https://www.linkedin.com/in/piyanshu-dolare-4a8a1328b"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="site-footer__link"
+        >
+          LinkedIn ↗
+        </a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

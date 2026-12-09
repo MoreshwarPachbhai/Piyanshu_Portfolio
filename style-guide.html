@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neo-Brutalist Design System — Piyanshu Dolare Portfolio</title>
+
+  <!-- Chunky Neo-Brutalist Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- Design System Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="section">
+    <div class="container">
+      <div class="card card--yellow">
+        <div class="card__body">
+          <div class="cluster">
+            <span class="sticker sticker--tilt-left">STAGE 2 // DESIGN SYSTEM</span>
+            <span class="badge badge--cyan">NEO-BRUTALISM</span>
+            <span class="badge">3-4PX BORDERS</span>
+            <span class="badge badge--lime">0 BLUR SHADOWS</span>
+          </div>
+          <h1 class="display-xl">Design System Preview</h1>
+          <p class="lead">
+            Foundations, color tokens, typography scale, grid structure, and reusable
+            neo-brutalist UI components for Piyanshu Dolare's portfolio.
+          </p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. Color Palette -->
+    <section class="section section--bordered" aria-labelledby="heading-colors">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-heading__eyebrow">01 / Tokens</span>
+          <h2 id="heading-colors" class="section-heading__title">Color Palette</h2>
+          <p class="section-heading__subtitle">
+            Flat, bold neo-brutalist accents paired with a warm off-white grid canvas and solid black ink.
+          </p>
+        </div>
+
+        <div class="grid-4">
+          <div class="swatch">
+            <div class="swatch__color" style="background-color: var(--color-bg);"></div>
+            <div class="swatch__meta">
+              <span class="swatch__name">Canvas Cream</span>
+              <span class="swatch__hex">--color-bg · #FFFDF5</span>
+            </div>
+          </div>
+          <div class="swatch">
+            <div class="swatch__color bg-yellow"></div>
+            <div class="swatch__meta">
+              <span class="swatch__name">Signal Yellow</span>
+              <span class="swatch__hex">--color-yellow · #FFE500</span>
+            </div>
+          </div>
+          <div class="swatch">
+            <div class="swatch__color bg-cyan"></div>
+            <div class="swatch__meta">
+              <span class="swatch__name">Telemetry Cyan</span>
+              <span class="swatch__hex">--color-cyan · #00E5FF</span>
+            </div>
+          </div>
+          <div class="swatch">
+            <div class="swatch__color bg-lime"></div>
+            <div class="swatch__meta">
+              <span class="swatch__name">Aero Lime</span>
+              <span class="swatch__hex">--color-lime · #B8FF00</span>
+            </div>
+          </div>
+          <div class="swatch">
+            <div class="swatch__color bg-pink"></div>
+            <div class="swatch__meta">
+              <span class="swatch__name">Punch Pink</span>
+              <span class="swatch__hex">--color-pink · #FF6EB4</span>
+            </div>
+          </div>
+          <div class="swatch">
+            <div class="swatch__color bg-orange"></div>
+            <div class="swatch__meta">
+              <span class="swatch__name">Thrust Orange</span>
+              <span class="swatch__hex">--color-orange · #FF8A00</span>
+            </div>
+          </div>
+          <div class="swatch">
+            <div class="swatch__color bg-white"></div>
+            <div class="swatch__meta">
+              <span class="swatch__name">Card White</span>
+              <span class="swatch__hex">--color-surface · #FFFFFF</span>
+            </div>
+          </div>
+          <div class="swatch">
+            <div class="swatch__color" style="background-color: var(--color-ink);"></div>
+            <div class="swatch__meta">
+              <span class="swatch__name">Pure Ink</span>
+              <span class="swatch__hex">--color-ink · #000000</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Typography -->
+    <section class="section section--bordered" aria-labelledby="heading-type">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-heading__eyebrow">02 / Type Scale</span>
+          <h2 id="heading-type" class="section-heading__title">Typography</h2>
+        </div>
+
+        <div class="card">
+          <div class="card__body stack">
+            <div>
+              <span class="eyebrow">Display XL — Archivo Black</span>
+              <p class="display-xl">Aeronautical Engineering</p>
+            </div>
+            <div>
+              <span class="eyebrow">Heading 2 — Clamp Scale</span>
+              <h2>VTOL UAV Development</h2>
+            </div>
+            <div>
+              <span class="eyebrow">Heading 3</span>
+              <h3>Fixed-Wing Payload System</h3>
+            </div>
+            <div>
+              <span class="eyebrow">Lead Paragraph — Space Grotesk</span>
+              <p class="lead">
+                Chunky display headlines paired with clean geometric body typography for fast scanning and high readability.
+              </p>
+            </div>
+            <div>
+              <span class="eyebrow">Monospace Metadata — Space Mono</span>
+              <p class="mono">WINGSPAN: 144 CM // BATTERY: 3S 2200MAH LIPO // 2023 - 2027</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Buttons & Links -->
+    <section class="section section--bordered" aria-labelledby="heading-buttons">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-heading__eyebrow">03 / Interactive</span>
+          <h2 id="heading-buttons" class="section-heading__title">Buttons &amp; Links</h2>
+          <p class="section-heading__subtitle">
+            Hover or click any button to test the physical press-down offset shadow animation.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="card__header">
+              <h3>Button Variants</h3>
+            </div>
+            <div class="card__body stack">
+              <div class="cluster">
+                <button type="button" class="btn btn--primary">Primary Yellow</button>
+                <button type="button" class="btn btn--cyan">Cyan Action</button>
+                <button type="button" class="btn btn--lime">Lime Action</button>
+              </div>
+              <div class="cluster">
+                <button type="button" class="btn btn--pink">Pink Action</button>
+                <button type="button" class="btn btn--orange">Orange Action</button>
+                <button type="button" class="btn btn--secondary">Secondary White</button>
+              </div>
+              <div class="cluster">
+                <button type="button" class="btn btn--sm btn--primary">Small Button</button>
+                <button type="button" class="btn btn--lg btn--cyan">Large CTA Button</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card__header bg-cyan">
+              <h3>Links &amp; Navigation Pills</h3>
+            </div>
+            <div class="card__body stack">
+              <p>
+                Inline text supports a bold
+                <a href="#heading-buttons" class="link">highlighted underline link</a>
+                with high-contrast yellow hover fill.
+              </p>
+              <div class="cluster">
+                <a href="#heading-buttons" class="link--boxed">Boxed Link ↗</a>
+                <a href="#heading-buttons" class="link--boxed">LinkedIn Profile ↗</a>
+                <a href="#heading-buttons" class="link--boxed">Email Contact ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Tags, Badges & Stickers -->
+    <section class="section section--bordered" aria-labelledby="heading-tags">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-heading__eyebrow">04 / Micro-Components</span>
+          <h2 id="heading-tags" class="section-heading__title">Tags, Badges &amp; Stickers</h2>
+        </div>
+
+        <div class="card">
+          <div class="card__body stack">
+            <div>
+              <span class="eyebrow">Skill &amp; Tech Tags</span>
+              <div class="cluster" style="margin-top: var(--space-2);">
+                <span class="tag">Mission Planner</span>
+                <span class="tag tag--yellow">Arduino IDE</span>
+                <span class="tag tag--cyan">QGroundControl</span>
+                <span class="tag tag--lime">SolidWorks</span>
+                <span class="tag tag--pink">Flight Testing</span>
+                <span class="tag tag--orange">UAV Design</span>
+              </div>
+            </div>
+
+            <div>
+              <span class="eyebrow">Tilted Stickers</span>
+              <div class="cluster" style="margin-top: var(--space-3);">
+                <span class="sticker sticker--tilt-left">Team Lead</span>
+                <span class="sticker bg-pink sticker--tilt-right">10+ Aero Competitions</span>
+                <span class="sticker bg-cyan sticker--tilt-left">144 cm Wingspan</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Cards & Grid -->
+    <section class="section section--bordered" aria-labelledby="heading-cards">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-heading__eyebrow">05 / Surfaces</span>
+          <h2 id="heading-cards" class="section-heading__title">Card Layouts</h2>
+        </div>
+
+        <div class="grid-3">
+          <article class="card card--interactive">
+            <div class="card__header bg-yellow">
+              <h3>Standard Card</h3>
+            </div>
+            <div class="card__body">
+              <p>Thick 4px borders, hard 6px offset shadow, and crisp header/body separation.</p>
+              <div class="cluster">
+                <span class="tag tag--cyan">Component</span>
+                <span class="tag">Interactive</span>
+              </div>
+            </div>
+            <div class="card__footer">
+              <a href="#heading-cards" class="btn btn--sm btn--lime">Inspect</a>
+            </div>
+          </article>
+
+          <article class="card card--interactive card--cyan">
+            <div class="card__body">
+              <span class="badge">HIGHLIGHT BLOCK</span>
+              <h3>Colored Surface Card</h3>
+              <p>Full-bleed accent card for callouts, metrics, or featured achievements.</p>
+            </div>
+          </article>
+
+          <article class="card card--interactive card--pink">
+            <div class="card__body">
+              <span class="badge badge--yellow">TIMELINE / ROLE</span>
+              <h3>Accent Block</h3>
+              <p>Supports high-contrast black typography across all neo-brutalist color fills.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
