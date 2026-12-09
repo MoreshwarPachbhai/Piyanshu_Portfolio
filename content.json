@@ -96,6 +96,32 @@
       },
       "links": [],
       "todo": "TODO: No GitHub/demo links provided in resume."
+    },
+    {
+      "title": "Human Following Robot – Independently Developed Prototype",
+      "role": "Independent Prototype",
+      "summary": "Designed and developed a robotic vehicle prototype capable of detecting and following human movement, independently handling mechanical assembly, electronic integration, sensor interfacing, programming, servo-based steering, and variable wheel rotation.",
+      "highlights": [
+        "Ultrasonic sensors for distance measurement and object detection.",
+        "IR sensors for directional detection and movement control.",
+        "Servo motor-based steering mechanism for vehicle turning.",
+        "Variable wheel rotation mechanism for turning and directional movement.",
+        "Four-wheel robotic vehicle platform.",
+        "Electronic circuit design and component integration."
+      ],
+      "technologiesUsed": [
+        "C++",
+        "Embedded C",
+        "IR Sensors",
+        "Ultrasonic Sensors",
+        "Servo Motor",
+        "Variable Wheel Rotation Control"
+      ],
+      "images": [
+        "assets/images/human-following-robot-1.jpg",
+        "assets/images/human-following-robot-2.jpg"
+      ],
+      "links": []
     }
   ],
   "skills": {
